@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login page</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: poppins, sans-serif;
+        background: #eeaeca;
+        background: radial-gradient(
+          circle,
+          rgba(238, 174, 202, 1) 0%,
+          rgba(148, 187, 233, 1) 100%
+        );
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .login-box {
+        width: 380px;
+        padding: 35px;
+        background: #ffefba; /* fallback for old browsers */
+        background: -webkit-linear-gradient(
+          to right,
+          #ffffff,
+          #ffefba
+        ); /* Chrome 10-25, Safari 5.1-6 */
+        background: linear-gradient(
+          to right,
+          #ffffff,
+          #ffefba
+        ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+        border-radius: 12px;
+        box-shadow: 10px 10px #00000048;
+      }
+
+      .login-box h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #333;
+      }
+
+      .input-group {
+        margin-bottom: 18px;
+      }
+
+      .input-group label {
+        font-size: 14px;
+        display: block;
+        margin-bottom: 6px;
+        color: #333;
+      }
+
+      .input-group input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+      }
+
+      .input-group input:focus {
+        border-color: #3a78f2;
+        outline: none;
+      }
+
+      .button-login {
+        background-image: linear-gradient(
+          to right,
+          #1f1c2c 0%,
+          #928dab 51%,
+          #1f1c2c 100%
+        );
+      }
+      .button-login {
+        width: 100px;
+        margin: 10px auto 0; /* centers horizontally */
+        padding: 12px;
+        transition: 0.5s;
+        background-size: 200% auto;
+        color: white;
+        border-radius: 6px;
+        display: block;
+        cursor: pointer;
+      }
+
+      .button-login:hover {
+        background-position: right center; /* change the direction of the change here */
+        color: #fff;
+        text-decoration: none;
+      }
+
+      .signup-text {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 14px;
+      }
+
+      .signup-text a {
+        color: #2d07da;
+        text-decoration: none;
+      }
+
+      .signup-text a:hover {
+        text-decoration: underline;
+      }
+      @media (max-width: 640px) {
+        .login-box {
+          width: 300px;
+          padding: 25px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="login-box">
+      <h2>Login</h2>
+      <form>
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" required />
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <button type="submit" class="button-login">Login</button>
+      </form>
+      <p class="signup-text">
+        Don't have an account?
+        <a href="#">Sign up</a>
+      </p>
+    </div>
+  </body>
+</html>
